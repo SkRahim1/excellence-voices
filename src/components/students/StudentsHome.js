@@ -62,6 +62,48 @@ export default function StudentsHome() {
         </div>
 
         <div className="other-materials-grid">
+          {/* PICTURE DESCRIPTION COMPETITION CARD (1ST & 2ND CLASS) */}
+          <Link
+            to="/students/other-materials/picture-description"
+            className="directory-card"
+          >
+            <div className="directory-badge-bar">
+              <div
+                className="directory-icon-box"
+                style={{ color: "#7c3aed", background: "rgba(124, 58, 237, 0.08)" }}
+              >
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                  <circle cx="9" cy="9" r="2" />
+                  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                </svg>
+              </div>
+              <span
+                className="directory-tag"
+                style={{ background: "rgba(124, 58, 237, 0.12)", color: "#6d28d9" }}
+              >
+                1st &amp; 2nd Class • Competition
+              </span>
+            </div>
+            <h3 className="directory-title">Picture Description Competition</h3>
+            <p className="directory-desc">
+              Picture Description Practice Book for the Picture Description Competition for 1st and 2nd Class:
+              5-step guide, key words, and 15 illustrated picture topics.
+            </p>
+            <span className="directory-action-link">
+              Open Practice Book (19 Pages) →
+            </span>
+          </Link>
+
           {/* DEBATE 2026 DIRECTORY CARD */}
           <Link
             to="/students/other-materials/debate-2026"

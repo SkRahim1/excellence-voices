@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { Folder, ArrowRight, ArrowLeft, Sparkles, FileText, BookOpen } from "lucide-react";
+import { Folder, ArrowRight, ArrowLeft, Sparkles, FileText, BookOpen, Image as ImageIcon } from "lucide-react";
 import "./Debate2026Page.css";
 
 export default function OtherMaterialsHome() {
@@ -9,6 +9,17 @@ export default function OtherMaterialsHome() {
   }, []);
 
   const directories = [
+    {
+      id: "picture-description",
+      title: "Picture Description Competition",
+      tag: "1st & 2nd Class • Competition",
+      description:
+        "Practice Book for the Picture Description Competition for 1st and 2nd Class: 5-step guide, useful key words, sentence starters, and 15 illustrated picture topics.",
+      path: "/students/other-materials/picture-description",
+      fileCount: "19 Pages • 15 Picture Topics",
+      badgeColor: "#7c3aed",
+      iconType: "picture"
+    },
     {
       id: "debate-2026",
       title: "Debate 2026",
@@ -63,13 +74,31 @@ export default function OtherMaterialsHome() {
             <div className="directory-badge-bar">
               <div
                 className="directory-icon-box"
-                style={dir.iconType === "book" ? { color: "#2563eb", background: "rgba(37, 99, 235, 0.08)" } : {}}
+                style={
+                  dir.iconType === "picture"
+                    ? { color: "#7c3aed", background: "rgba(124, 58, 237, 0.08)" }
+                    : dir.iconType === "book"
+                    ? { color: "#2563eb", background: "rgba(37, 99, 235, 0.08)" }
+                    : {}
+                }
               >
-                {dir.iconType === "book" ? <BookOpen size={28} /> : <Folder size={28} />}
+                {dir.iconType === "picture" ? (
+                  <ImageIcon size={28} />
+                ) : dir.iconType === "book" ? (
+                  <BookOpen size={28} />
+                ) : (
+                  <Folder size={28} />
+                )}
               </div>
               <span
                 className="directory-tag"
-                style={dir.iconType === "book" ? { background: "rgba(37, 99, 235, 0.12)", color: "#1d4ed8" } : {}}
+                style={
+                  dir.iconType === "picture"
+                    ? { background: "rgba(124, 58, 237, 0.12)", color: "#6d28d9" }
+                    : dir.iconType === "book"
+                    ? { background: "rgba(37, 99, 235, 0.12)", color: "#1d4ed8" }
+                    : {}
+                }
               >
                 {dir.tag}
               </span>

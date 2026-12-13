@@ -578,6 +578,14 @@ export default function VoiceBot() {
       return;
     }
 
+    if (query.includes("picture description") || query.includes("open picture")) {
+      navigate("/students/other-materials/picture-description");
+      speak("Opening Picture Description Practice Book for the 1st and 2nd Class Picture Description Competition.", () => {
+        setAppState("LISTENING");
+      });
+      return;
+    }
+
     if (query.includes("english book") || query.includes("english to start with") || query.includes("open english")) {
       navigate("/students/other-materials/english-book");
       speak("Opening English to Start With book. Here you will find the 30 illustrated conversation units with Saniya.", () => {
