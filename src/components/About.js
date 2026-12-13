@@ -34,26 +34,34 @@ export default function About({ activeSection }) {
     },
   };
 
+  const baseUrl = process.env.PUBLIC_URL || "";
+
   const teamMembers = [
     {
       name: "Rahim Shaikh",
       role: "Co-Founder & Head of Technology",
       qualification: "BCA · BPCH · M.A. English",
-      icon: <Cpu size={26} color="#0D2D59" />,
+      photo: `${baseUrl}/director%20photos/director1.jpeg`,
+      photoPosition: "center 15%",
+      icon: <Cpu size={22} color="#0D2D59" />,
       initials: "RS",
     },
     {
       name: "Raviteja Pendem",
       role: "Co-Founder & Head of School Partnerships",
       qualification: "B.Tech",
-      icon: <Handshake size={26} color="#0D2D59" />,
+      photo: `${baseUrl}/director%20photos/director2.jpeg`,
+      photoPosition: "center 18%",
+      icon: <Handshake size={22} color="#0D2D59" />,
       initials: "RP",
     },
     {
       name: "Lakshya Rana",
       role: "Co-Founder & Training & Operations Lead",
       qualification: "B.A. English",
-      icon: <BookOpen size={26} color="#0D2D59" />,
+      photo: `${baseUrl}/director%20photos/director3.jpeg`,
+      photoPosition: "center 15%",
+      icon: <BookOpen size={22} color="#0D2D59" />,
       initials: "LR",
     },
   ];
@@ -138,7 +146,12 @@ export default function About({ activeSection }) {
               <motion.div key={member.name} className="team-card" variants={cardVariants}>
                 <div className="team-avatar-wrapper">
                   <div className="team-avatar">
-                    <span>{member.initials}</span>
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      className="team-avatar-img"
+                      style={{ objectPosition: member.photoPosition }}
+                    />
                   </div>
                   <div className="team-icon-badge">
                     {member.icon}
