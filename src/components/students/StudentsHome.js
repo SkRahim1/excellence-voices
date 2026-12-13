@@ -62,7 +62,7 @@ export default function StudentsHome() {
         </div>
 
         <div className="other-materials-grid">
-          {/* PICTURE DESCRIPTION COMPETITION CARD (1ST & 2ND CLASS) */}
+          {/* PICTURE DESCRIPTION COMPETITION CARD (2ND & 3RD CLASS) */}
           <Link
             to="/students/other-materials/picture-description"
             className="directory-card"
@@ -91,12 +91,12 @@ export default function StudentsHome() {
                 className="directory-tag"
                 style={{ background: "rgba(124, 58, 237, 0.12)", color: "#6d28d9" }}
               >
-                1st &amp; 2nd Class • Competition
+                2nd &amp; 3rd Class • Competition
               </span>
             </div>
             <h3 className="directory-title">Picture Description Competition</h3>
             <p className="directory-desc">
-              Picture Description Practice Book for the Picture Description Competition for 1st and 2nd Class:
+              Picture Description Practice Book for the Picture Description Competition for 2nd and 3rd Class:
               5-step guide, key words, and 15 illustrated picture topics.
             </p>
             <span className="directory-action-link">

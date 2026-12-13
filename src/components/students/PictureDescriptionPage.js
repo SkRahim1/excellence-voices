@@ -87,7 +87,7 @@ export default function PictureDescriptionPage() {
           <ArrowLeft size={16} /> Back to Other Materials
         </Link>
         <span className="breadcrumb-separator">/</span>
-        <span className="breadcrumb-active">Picture Description Competition (1st &amp; 2nd Class)</span>
+        <span className="breadcrumb-active">Picture Description Competition (2nd &amp; 3rd Class)</span>
       </div>
 
       {/* Hero Banner */}
@@ -100,18 +100,18 @@ export default function PictureDescriptionPage() {
             color: "#f5f3ff",
           }}
         >
-          <Award size={15} /> Picture Description Competition • 1st &amp; 2nd Class
+          <Award size={15} /> Picture Description Competition • 2nd &amp; 3rd Class
         </div>
         <h1 className="debate-title">Picture Description Practice Book</h1>
         <p className="debate-subtitle">
-          Official preparation material for the <strong>Picture Description Competition for 1st and 2nd Class</strong>.
+          Official preparation material for the <strong>Picture Description Competition for 2nd and 3rd Class</strong>.
           Build observation skills, learn useful key words and sentence starters, and practice 15 illustrated picture
           topics with guided descriptions.
         </p>
 
         <div className="debate-meta-tags">
           <span className="debate-meta-pill">
-            <Award size={14} /> Competition: 1st &amp; 2nd Class
+            <Award size={14} /> Competition: 2nd &amp; 3rd Class
           </span>
           <span className="debate-meta-pill">
             <ImageIcon size={14} /> 15 Picture Topics
@@ -129,7 +129,7 @@ export default function PictureDescriptionPage() {
       <div className="debate-card featured-card" style={{ marginBottom: "28px" }}>
         <div className="debate-card-header">
           <span className="module-number-tag">
-            Picture Description Competition • 1st &amp; 2nd Class
+            Picture Description Competition • 2nd &amp; 3rd Class
           </span>
           <span className="pdf-icon-badge">
             <FileText size={14} /> PDF • 19 Pages
@@ -141,7 +141,7 @@ export default function PictureDescriptionPage() {
         </h2>
         <p className="debate-card-desc">
           Specially recommended for students preparing for the{" "}
-          <strong>Picture Description Competition for 1st and 2nd Class</strong>. Includes a 5-step guide on page 3
+          <strong>Picture Description Competition for 2nd and 3rd Class</strong>. Includes a 5-step guide on page 3
           and 15 practice pictures (pages 4–18), each featuring Key Words, Things to Notice, and Sample Descriptions.
         </p>
 
@@ -197,7 +197,7 @@ export default function PictureDescriptionPage() {
               <CheckCircle2 size={18} color="#6d28d9" /> How to Describe a Picture? (5 Steps — Page 3)
             </h3>
             <p style={{ margin: "4px 0 0", color: "#64748b", fontSize: "14px" }}>
-              Follow this simple order for the 1st and 2nd Class Picture Description Competition.
+              Follow this simple order for the 2nd and 3rd Class Picture Description Competition.
             </p>
           </div>
           <button
@@ -347,7 +347,7 @@ export default function PictureDescriptionPage() {
               <div className="pdf-modal-title-area">
                 <BookOpen size={20} color="#eba925" />
                 <h3 className="pdf-modal-title">
-                  Picture Description Practice Book (1st &amp; 2nd Class Competition) — Page {viewerPage}
+                  Picture Description Practice Book (2nd &amp; 3rd Class Competition) — Page {viewerPage}
                 </h3>
               </div>
 

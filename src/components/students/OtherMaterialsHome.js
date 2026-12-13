@@ -12,9 +12,9 @@ export default function OtherMaterialsHome() {
     {
       id: "picture-description",
       title: "Picture Description Competition",
-      tag: "1st & 2nd Class • Competition",
+      tag: "2nd & 3rd Class • Competition",
       description:
-        "Practice Book for the Picture Description Competition for 1st and 2nd Class: 5-step guide, useful key words, sentence starters, and 15 illustrated picture topics.",
+        "Practice Book for the Picture Description Competition for 2nd and 3rd Class: 5-step guide, useful key words, sentence starters, and 15 illustrated picture topics.",
       path: "/students/other-materials/picture-description",
       fileCount: "19 Pages • 15 Picture Topics",
       badgeColor: "#7c3aed",

@@ -580,7 +580,7 @@ export default function VoiceBot() {
 
     if (query.includes("picture description") || query.includes("open picture")) {
       navigate("/students/other-materials/picture-description");
-      speak("Opening Picture Description Practice Book for the 1st and 2nd Class Picture Description Competition.", () => {
+      speak("Opening Picture Description Practice Book for the 2nd and 3rd Class Picture Description Competition.", () => {
         setAppState("LISTENING");
       });
       return;
