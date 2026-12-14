@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { Folder, ArrowRight, ArrowLeft, Sparkles, FileText, BookOpen, Image as ImageIcon } from "lucide-react";
+import { Folder, ArrowRight, ArrowLeft, Sparkles, FileText, BookOpen, Image as ImageIcon, Mic } from "lucide-react";
 import "./Debate2026Page.css";
 
 export default function OtherMaterialsHome() {
@@ -10,6 +10,18 @@ export default function OtherMaterialsHome() {
 
   const directories = [
     {
+      id: "storytelling-guide",
+      title: "Storytelling Competition Guide",
+      tag: "Grades 1–9 • Part 1",
+      description:
+        "Storytelling Skills & Competition Guidelines (Common for Grades 1 – 9): 12 guided topics covering story structure, voice modulation, facial expressions, body language, stage confidence, and judging criteria.",
+      path: "/students/other-materials/storytelling-guide",
+      fileCount: "Part 1 • 12 Guided Topics (Pages 4–15)",
+      iconType: "storytelling",
+      iconStyle: { color: "#059669", background: "rgba(5, 150, 105, 0.08)" },
+      tagStyle: { background: "rgba(5, 150, 105, 0.12)", color: "#047857" }
+    },
+    {
       id: "picture-description",
       title: "Picture Description Competition",
       tag: "2nd & 3rd Class • Competition",
@@ -17,8 +29,9 @@ export default function OtherMaterialsHome() {
         "Practice Book for the Picture Description Competition for 2nd and 3rd Class: 5-step guide, useful key words, sentence starters, and 15 illustrated picture topics.",
       path: "/students/other-materials/picture-description",
       fileCount: "19 Pages • 15 Picture Topics",
-      badgeColor: "#7c3aed",
-      iconType: "picture"
+      iconType: "picture",
+      iconStyle: { color: "#7c3aed", background: "rgba(124, 58, 237, 0.08)" },
+      tagStyle: { background: "rgba(124, 58, 237, 0.12)", color: "#6d28d9" }
     },
     {
       id: "debate-2026",
@@ -28,8 +41,9 @@ export default function OtherMaterialsHome() {
         "Official debate curriculum modules covering fundamentals, argument construction, persuasive phrasing, advanced rebuttal methods, and 15 topic argument banks.",
       path: "/students/other-materials/debate-2026",
       fileCount: "5 Module PDFs + 1 Guide",
-      badgeColor: "#eba925",
-      iconType: "folder"
+      iconType: "folder",
+      iconStyle: {},
+      tagStyle: {}
     },
     {
       id: "english-book",
@@ -39,8 +53,9 @@ export default function OtherMaterialsHome() {
         "Friendly Learning Conversations with Saniya: 30 illustrated real-life conversation units, useful sentences, speaking practice, and fun roleplay activities for everyday English fluency.",
       path: "/students/other-materials/english-book",
       fileCount: "34 Pages Full-Color Illustrated Book",
-      badgeColor: "#2563eb",
-      iconType: "book"
+      iconType: "book",
+      iconStyle: { color: "#2563eb", background: "rgba(37, 99, 235, 0.08)" },
+      tagStyle: { background: "rgba(37, 99, 235, 0.12)", color: "#1d4ed8" }
     }
   ];
 
@@ -74,15 +89,11 @@ export default function OtherMaterialsHome() {
             <div className="directory-badge-bar">
               <div
                 className="directory-icon-box"
-                style={
-                  dir.iconType === "picture"
-                    ? { color: "#7c3aed", background: "rgba(124, 58, 237, 0.08)" }
-                    : dir.iconType === "book"
-                    ? { color: "#2563eb", background: "rgba(37, 99, 235, 0.08)" }
-                    : {}
-                }
+                style={dir.iconStyle}
               >
-                {dir.iconType === "picture" ? (
+                {dir.iconType === "storytelling" ? (
+                  <Mic size={28} />
+                ) : dir.iconType === "picture" ? (
                   <ImageIcon size={28} />
                 ) : dir.iconType === "book" ? (
                   <BookOpen size={28} />
@@ -92,13 +103,7 @@ export default function OtherMaterialsHome() {
               </div>
               <span
                 className="directory-tag"
-                style={
-                  dir.iconType === "picture"
-                    ? { background: "rgba(124, 58, 237, 0.12)", color: "#6d28d9" }
-                    : dir.iconType === "book"
-                    ? { background: "rgba(37, 99, 235, 0.12)", color: "#1d4ed8" }
-                    : {}
-                }
+                style={dir.tagStyle}
               >
                 {dir.tag}
               </span>

@@ -594,6 +594,14 @@ export default function VoiceBot() {
       return;
     }
 
+    if (query.includes("storytelling guide") || query.includes("storytelling competition") || query.includes("open storytelling")) {
+      navigate("/students/other-materials/storytelling-guide");
+      speak("Opening Storytelling Competition Guide Part 1 for Grades 1 to 9.", () => {
+        setAppState("LISTENING");
+      });
+      return;
+    }
+
     // Navigation Home
     if (query.includes("go home") || query.includes("go back") || query === "back" || query.includes("open portal")) {
       navigate("/students");

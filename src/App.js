@@ -24,6 +24,7 @@ import OtherMaterialsHome from "./components/students/OtherMaterialsHome";
 import Debate2026Page from "./components/students/Debate2026Page";
 import EnglishBookPage from "./components/students/EnglishBookPage";
 import PictureDescriptionPage from "./components/students/PictureDescriptionPage";
+import StorytellingGuidePage from "./components/students/StorytellingGuidePage";
 //trainer route protection
 import TrainerProtectedPopup from "./components/TrainerProtectedPopup";
 import TeacherProtectedPopup from "./components/TeacherProtectedPopup";
@@ -375,6 +376,20 @@ export default function App() {
           <Route
             path="/students/english-book"
             element={<Navigate to="/students/other-materials/english-book" replace />}
+          />
+
+          <Route
+            path="/students/other-materials/storytelling-guide"
+            element={
+              <ProtectedRoute isAuthenticated={isStudentAuthenticated} setIsAuthenticated={setIsStudentAuthenticated}>
+                <StorytellingGuidePage />
+              </ProtectedRoute>
+            }
+          />
+
+          <Route
+            path="/students/storytelling-guide"
+            element={<Navigate to="/students/other-materials/storytelling-guide" replace />}
           />
 
           <Route

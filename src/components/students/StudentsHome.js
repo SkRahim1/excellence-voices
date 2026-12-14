@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Folder, ArrowRight, Sparkles, FileText, Award, BookOpen } from "lucide-react";
+import { Folder, ArrowRight, Sparkles, FileText, Award, BookOpen, Mic } from "lucide-react";
 import "./Debate2026Page.css";
 
 export default function StudentsHome() {
@@ -62,6 +62,51 @@ export default function StudentsHome() {
         </div>
 
         <div className="other-materials-grid">
+          {/* STORYTELLING COMPETITION GUIDE CARD (GRADES 1-9) */}
+          <Link
+            to="/students/other-materials/storytelling-guide"
+            className="directory-card"
+          >
+            <div className="directory-badge-bar">
+              <div
+                className="directory-icon-box"
+                style={{ color: "#059669", background: "rgba(5, 150, 105, 0.08)" }}
+              >
+                <Mic size={26} />
+              </div>
+              <span
+                className="directory-tag"
+                style={{ background: "rgba(5, 150, 105, 0.12)", color: "#047857" }}
+              >
+                Grades 1–9 • Part 1
+              </span>
+            </div>
+
+            <h3 className="directory-title">Storytelling Competition Guide</h3>
+            <p className="directory-desc">
+              Storytelling Skills &amp; Competition Guidelines (Common for Grades 1 – 9): 12 guided topics covering story structure, voice modulation, stage confidence, and judging criteria.
+            </p>
+
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "8px",
+                fontSize: "13px",
+                color: "#64748b",
+                marginBottom: "16px"
+              }}
+            >
+              <FileText size={15} color="#0d2d59" />
+              <span>Part 1 • 12 Guided Topics (Pages 4–15)</span>
+            </div>
+
+            <div className="directory-action-link">
+              <span>Open Storytelling Guide</span>
+              <ArrowRight size={18} />
+            </div>
+          </Link>
+
           {/* PICTURE DESCRIPTION COMPETITION CARD (2ND & 3RD CLASS) */}
           <Link
             to="/students/other-materials/picture-description"
